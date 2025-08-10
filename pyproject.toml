@@ -1,0 +1,11 @@
+[project]
+name = "music-text"
+version = "1.0.0"
+description = "A tool to play music with lyrics from Yandex.Music"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "pygame>=2.6.1",
+    "yandex-music>=2.2.0",
+]
